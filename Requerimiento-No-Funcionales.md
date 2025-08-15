@@ -1,4 +1,3 @@
-# Requerimientos No Funcionales
 
 ## 1. Rendimiento
 - El sistema debe permitir la búsqueda de comercios y productos en menos de **10 segundos**.
