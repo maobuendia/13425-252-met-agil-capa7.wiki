@@ -1,5 +1,5 @@
-Welcome to the 13425-252-met-agil-capa7 wiki!
-# 📦 Requerimientos Funcionales - App de Delivery
+
+# Requerimientos Funcionales - App de Delivery
 
 ## 1. Módulo de Usuarios
 - **Registro y autenticación**
