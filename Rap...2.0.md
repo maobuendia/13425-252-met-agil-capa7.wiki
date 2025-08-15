@@ -9,11 +9,10 @@ Este documento describe las **funciones innovadoras** propuestas para nuestra ap
 | Nº  | Funcionalidad Innovadora                     | Descripción | Diferencia con Competencia |
 |-----|----------------------------------------------|-------------|----------------------------|
 | 1   | **Optimización Inteligente de Rutas con IA Local** | Algoritmo que aprende patrones de tráfico y pedidos en la zona para reducir tiempos de entrega. | Competencia usa solo rutas estándar de Google Maps sin personalización local. |
-| 2   | **Gamificación para Clientes y Repartidores** | Logros, insignias y recompensas por pedidos frecuentes o entregas puntuales. | Rappi y Uber Eats no poseen un sistema de gamificación activo y visible. |
+| 2   | **Gamificación para Clientes y Repartidores** | Logros, insignias y recompensas por pedidos frecuentes o entregas puntuales. | Rappi y Didi food no poseen un sistema de gamificación activo y visible. |
 | 3   | **Sistema de Pedidos Grupales Inteligente** | Detecta automáticamente usuarios cercanos para compartir costo de envío. | Competencia no agrupa pedidos automáticamente según ubicación. |
-| 4   | **Modo Offline Inteligente** | Permite preparar un pedido sin conexión y enviarlo al recuperar señal. | 
-| 5   | **Delivery Sostenible** | Opción de elegir repartidores en bicicleta o vehículos eléctricos, con cálculo de huella de carbono. | Competencia no prioriza reparto sostenible como opción destacada. |
-| 6   | **Pagos en Criptomonedas o Moneda Local Digital** | Acepta pagos en criptomonedas y moneda digital universitaria. | Competencia no admite pagos en cripto de forma oficial. |
+| 4   | **Delivery Sostenible** | Opción de elegir repartidores en bicicleta o vehículos eléctricos, con cálculo de huella de carbono. | Competencia no prioriza reparto sostenible como opción destacada. |
+| 5   | **Pagos en Criptomonedas o Moneda Local Digital** | Acepta pagos en criptomonedas y moneda digital universitaria. | Competencia no admite pagos en cripto de forma oficial. |
 
 ---
 
