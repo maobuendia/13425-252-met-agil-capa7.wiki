@@ -29,7 +29,7 @@ Atrae usuarios con conciencia ambiental y diferencia la app con un compromiso so
 
 ## Modo Comunidad
 **Descripción:**  
-Los usuarios pueden crear grupos barriales o comunitarios para compartir envíos y dividir costos de delivery.  
+Los usuarios pueden crear grupos comunitarios para compartir envíos y dividir costos de delivery.  
 
 **Valor agregado:**  
 Reduce gastos, fomenta la economía colaborativa y genera sentido de comunidad.
