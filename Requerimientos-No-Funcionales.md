@@ -1,1 +1,0 @@
-# Requerimientos No Funcionales
