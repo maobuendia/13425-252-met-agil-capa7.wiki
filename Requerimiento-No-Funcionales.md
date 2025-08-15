@@ -21,34 +21,33 @@
 ## 3. Seguridad
 - **RNF-06 (A):** Todo el tráfico entre cliente y servidor debe estar cifrado mediante **HTTPS/TLS 1.2 o superior**.
 - **RNF-07 (A):** Las contraseñas deben almacenarse de forma cifrada usando **bcrypt** o un algoritmo equivalente o más seguro.
-- **RNF-10 (A):** Implementar medidas contra ataques **SQL Injection**.
+- **RNF-08 (A):** Implementar medidas contra ataques **SQL Injection**.
 
 ---
 
 ## 4. Usabilidad y Accesibilidad
-- **RNF-12 (M):** La interfaz debe ser intuitiva y consistente, permitiendo que un usuario nuevo pueda realizar su primer pedido en menos de **5 minutos**.
-- **RNF-14 (B):** Ofrecer soporte multilenguaje.
+- **RNF-09 (M):** La interfaz debe ser intuitiva y consistente, permitiendo que un usuario nuevo pueda realizar su primer pedido en menos de **5 minutos**.
+- **RNF-10 (B):** Ofrecer soporte multilenguaje.
 
 ---
 
 ## 5. Mantenibilidad
-- **RNF-15 (A):** El código debe ser modular y documentado, siguiendo buenas prácticas de programación.
+- **RNF-11 (A):** El código debe ser modular y documentado, siguiendo buenas prácticas de programación.
 
 ---
 
 ## 6. Escalabilidad
-- **RNF-18 (M):** La arquitectura debe permitir el escalado horizontal de servicios críticos (catálogo, pedidos).
+- **RNF-12 (M):** La arquitectura debe permitir el escalado horizontal de servicios críticos (catálogo, pedidos).
 
 ---
 
 ## 7. Compatibilidad
-- **RNF-20 (M):** Compatible con **Android 10+**.
+- **RNF-13 (M):** Compatible con **Android 10+**.
 
 ---
 
 ## 8. Privacidad y Cumplimiento Legal
-- **RNF-22 (A):** Cumplir con la **Ley de Protección de Datos Personales** vigente en el país de operación.
-- **RNF-23 (M):** Permitir a los usuarios solicitar la eliminación de sus datos personales (derechos ARCO).
-- **RNF-24 (B):** Anonimizar datos históricos para análisis estadístico.
+- **RNF-14 (A):** Cumplir con la **Ley de Protección de Datos Personales** vigente en el país de operación.
+- **RNF-15 (M):** Permitir a los usuarios solicitar la eliminación de sus datos personales.
 
 ---
