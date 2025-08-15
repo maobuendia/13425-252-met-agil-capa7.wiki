@@ -22,7 +22,7 @@
 ## 4. Seguridad
 - Cumplir con el estándar **PCI DSS** para manejo de datos de pago.
 - Uso de **HTTPS/TLS** para todas las comunicaciones.
-- Toda contraseña debe seer encriptada con algoritmos como **bcrypt**.
+- Toda contraseña debe ser encriptada con algoritmos como **bcrypt**.
 - Protección contra ataques **SQL Injection**, **XSS** y **CSRF**.
 
 ---
