@@ -9,7 +9,7 @@
 
 ## 2. Disponibilidad
 - La aplicación debe tener una disponibilidad mínima del **99.5% mensual**.
-- Debe contar con un plan de recuperación ante fallos (Disaster Recovery) que permita restaurar el servicio en menos de **30 minutos**.
+- Debe contar con un plan de recuperación ante fallos (Disaster Recovery)
 
 ---
 
@@ -22,8 +22,7 @@
 ## 4. Seguridad
 - Cumplir con el estándar **PCI DSS** para manejo de datos de pago.
 - Uso de **HTTPS/TLS** para todas las comunicaciones.
-- Encriptación de contraseñas con algoritmos como **bcrypt**.
-- Implementar autenticación de dos factores (2FA) como opción.
+- Toda contraseña debe seer encriptada con algoritmos como **bcrypt**.
 - Protección contra ataques **SQL Injection**, **XSS** y **CSRF**.
 
 ---
