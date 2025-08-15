@@ -1,12 +1,4 @@
 
-
-> **Prioridad:**  
-> - A = Alta (crítico para el sistema)  
-> - M = Media (importante pero no crítico inicial)  
-> - B = Baja (deseable o futuro)
-
----
-
 ## 1. Módulo de Usuarios
 
 - **Registro y autenticación**
