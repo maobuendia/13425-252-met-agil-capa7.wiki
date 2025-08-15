@@ -1,10 +1,11 @@
 
-# Requerimientos Funcionales - App de Delivery
+# Requerimientos Funcionales - App Delivery
 
 ## 1. Módulo de Usuarios
+
 - **Registro y autenticación**
   - Registro mediante email, teléfono o redes sociales.
-  - Inicio de sesión seguro con 2FA (opcional).
+  - Inicio de sesión seguro con 2FA.
   - Recuperación de contraseña.
 - **Gestión de perfil**
   - Editar datos personales (nombre, dirección, teléfono, foto).
@@ -14,6 +15,7 @@
 ---
 
 ## 2. Módulo de Productos y Comercios
+
 - **Listado de comercios**
   - Búsqueda por nombre, categoría o ubicación.
   - Filtros: tipo de producto, rango de precios, ofertas, tiempo de entrega.
@@ -22,11 +24,12 @@
   - Horarios de atención y calificaciones.
 - **Carrito de compras**
   - Agregar, modificar o eliminar productos.
-  - Cálculo de subtotal, impuestos y envío en tiempo real.
+  - Cálculo de subtotal, impuestos y envío.
 
 ---
 
 ## 3. Módulo de Pedidos
+
 - **Creación de pedido**
   - Selección de dirección y método de pago.
   - Confirmación previa al envío.
@@ -42,11 +45,12 @@
 ## 4. Módulo de Pagos
 - Integración con pasarelas (tarjetas, billeteras digitales, pago contra entrega).
 - Reembolsos y cancelaciones.
-- Cumplimiento de seguridad PCI DSS.
+- Cumplimiento de seguridad PCI DSS nivel1.
 
 ---
 
 ## 5. Módulo de Repartidores
+
 - Registro y autenticación.
 - Recepción y aceptación/rechazo de pedidos.
 - Navegación con mapas.
@@ -56,6 +60,7 @@
 ---
 
 ## 6. Módulo de Administración (Backoffice)
+
 - Gestión de usuarios, comercios y repartidores.
 - Control de inventario y precios.
 - Monitoreo de pedidos.
@@ -64,7 +69,8 @@
 ---
 
 ## 7. Notificaciones y Comunicación
-- Notificaciones push y por email.
+
+- Notificaciones push.
 - Chat con comercio o repartidor.
 - Mensajes promocionales y cupones.
 
