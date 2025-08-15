@@ -7,7 +7,7 @@
   - Recuperación de contraseña.
 - **Gestión de perfil**
   - Editar datos personales (nombre, dirección, teléfono, foto).
-  - Guardar múltiples direcciones.
+  - Guardar hasta 5 direcciones.
   - Configurar métodos de pago y notificaciones.
 
 ---
