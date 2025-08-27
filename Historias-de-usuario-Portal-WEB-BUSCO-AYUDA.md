@@ -1,0 +1,11 @@
+ Historias de Usuario - Proyecto Busco Ayuda
+
+| ID   | Historia de Usuario | Criterios de Aceptación |
+|------|---------------------|--------------------------|
+| HU1  | Como **independiente**, quiero **registrar mis servicios con mis datos personales y de contacto**, para que los usuarios puedan encontrarme y contratarme. | - El formulario debe solicitar: nombres, apellidos, foto, años de experiencia, servicio (de lista), teléfono y correo. <br> - El sistema confirma el registro exitoso. |
+| HU2  | Como **independiente registrado**, quiero **iniciar sesión en el portal**, para acceder a mi información. | - El login requiere correo y contraseña. <br> - Si las credenciales son correctas, el acceso es permitido. <br> - Si son incorrectas, se muestra mensaje de error. |
+| HU3  | Como **independiente autenticado**, quiero **editar mi información registrada**, para mantener mis datos actualizados. | - El independiente puede modificar cualquier campo de su perfil. <br> - El sistema guarda y confirma los cambios. |
+| HU4  | Como **usuario visitante**, quiero **ver un listado de independientes en forma de galería con foto, nombre y servicio**, para identificar fácilmente quién presta cada servicio. | - El listado muestra tarjetas con: foto, nombre del independiente y servicio. <br> - Cada tipo de servicio tiene un ícono representativo. |
+| HU5  | Como **usuario visitante**, quiero **filtrar el listado por tipo de servicio**, para encontrar más rápido lo que necesito. | - El sistema ofrece un filtro por categorías de servicio. <br> - Al aplicar un filtro, se muestran solo los independientes que prestan ese servicio. |
+| HU6  | Como **usuario visitante**, quiero **ver los detalles completos de un independiente al hacer clic en su tarjeta**, para conocer más sobre su experiencia y contacto. | - Al seleccionar una tarjeta, se abre una ventana con la información completa (nombre, experiencia, contacto, etc.). |
+| HU7  | Como **usuario interesado**, quiero **dejar un comentario en el perfil de un independiente ingresando mi correo válido**, para compartir mi experiencia y que otros lo puedan leer. | - El formulario de comentarios solicita texto y correo válido. <br> - El comentario se muestra en el perfil del independiente. <br> - Se valida que el correo tenga formato correcto. |
